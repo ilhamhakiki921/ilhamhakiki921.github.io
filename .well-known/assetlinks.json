@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.ilhamhakiki921.scan",
+        "sha256_cert_fingerprints": ["5E:D6:CF:5B:E0:31:EE:F9:54:B7:58:37:64:96:31:B6:0D:BA:A7:5C:27:94:1A:03:9A:A5:B1:C5:6E:59:5C:0B"]
+      }
+    }]
